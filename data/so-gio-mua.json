@@ -10,8 +10,8 @@
   "ecmwf_ifs": "Open-Meteo Historical Weather API – ECMWF IFS HRES 9 km, mưa từng giờ",
   "era5_land": "Open-Meteo Historical Weather API – tái phân tích ERA5-Land 0,1°"
  },
- "updatedAt": "2026-12-08T05:44:39.444Z",
- "count": 2533,
+ "updatedAt": "2026-12-09T02:50:45.880Z",
+ "count": 2534,
  "days": [
   {"date":"2020-01-01","hours":0,"mm":0,"periods":[],"source":"ecmwf_ifs"},
   {"date":"2020-01-02","hours":0,"mm":0,"periods":[],"source":"ecmwf_ifs"},
@@ -2545,6 +2545,7 @@
   {"date":"2026-12-04","hours":1,"mm":0.1,"periods":[[12,13,0.1]],"source":"ecmwf_ifs"},
   {"date":"2026-12-05","hours":4,"mm":2.4,"periods":[[12,16,2.4]],"source":"ecmwf_ifs"},
   {"date":"2026-12-06","hours":7,"mm":5.6,"periods":[[10,16,5.5],[19,20,0.1]],"source":"ecmwf_ifs"},
-  {"date":"2026-12-07","hours":7,"mm":2.9,"periods":[[10,17,2.9]],"source":"ecmwf_ifs"}
+  {"date":"2026-12-07","hours":7,"mm":2.9,"periods":[[10,17,2.9]],"source":"ecmwf_ifs"},
+  {"date":"2026-12-08","hours":0,"mm":0,"periods":[],"source":"ecmwf_ifs"}
  ]
 }
